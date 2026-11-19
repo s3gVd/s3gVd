@@ -10,11 +10,11 @@
 
 # Tlotliso Ledwaba
 
-ICT Diploma student at Sol Plaatje University, Kimberley. Specialising in digital forensics and offensive security - CTFs, pentesting, and security research.
+ICT Diploma student at Sol Plaatje University, Kimberley. Building a career towards Red Teamming and offensive security - CTFs, pentesting, and security research.
 
 ---
 
-### Currently working on
+### What I do on my free time
 
 Competing in CTFs with a focus on forensics, steganography, and web exploitation. Sharpening investigative skills across memory forensics, network analysis, and malware triage.
 
